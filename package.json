@@ -1,0 +1,26 @@
+{
+    "name": "websocket-proxy-tool",
+    "version": "1.0.0",
+    "description": "Node.js WebSocket proxy with terminal controls for testing.",
+    "main": "websocket_proxy.js",
+    "scripts": {
+        "start": "node websocket_proxy.js",
+        "test": "mocha tests/**/*.test.js --timeout 5000"
+    },
+    "keywords": [
+        "websocket",
+        "proxy",
+        "testing",
+        "tool",
+        "node.js"
+    ],
+    "author": "John Elliott",
+    "license": "ISC",
+    "dependencies": {
+        "ws": "^8.13.0"
+    },
+    "devDependencies": {
+        "mocha": "^10.0.0",
+        "chai": "^4.3.0"
+    }
+}
