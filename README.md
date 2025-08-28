@@ -34,6 +34,10 @@ const TARGET_WS_URL = 'wss://ws.example.com/';
 
 ## Usage
 
+### Update the client
+
+Replace the URL of the target WebSocket server with `ws://localhost:8080/`
+
 ### Running the Server
 
 Start the proxy server by running the following command:
